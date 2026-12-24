@@ -64,4 +64,9 @@ It keeps nothing of its own. Lines it wrote into the activity log stay there.
 3. Write your words in `resources/lang/en/ui.php`, then in the other six languages.
 4. Put your own picture into `art/`.
 
-MIT. By Zrzur.
+## Made by Zrzur
+
+This is part of [Byteprint](https://github.com/byteprinthq), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
+Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zrzur).
+
+Licence: MIT. Copyright (c) 2026 [Zrzur](https://zrzur.com). The extensions you build from it are yours.
