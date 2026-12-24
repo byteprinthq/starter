@@ -1,0 +1,5 @@
+/* Your classes start with starter: so they never touch the panel's. The colours are the panel's, so every theme fits. */
+@import 'tailwindcss/theme.css' layer(theme) prefix(starter);
+@import 'tailwindcss/utilities.css' layer(utilities) prefix(starter);
+@import '@pterodactyl/sdk/theme.css';
+@source './**/*.{ts,tsx}';

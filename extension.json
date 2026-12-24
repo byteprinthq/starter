@@ -1,0 +1,20 @@
+{
+  "id": "starter",
+  "name": "Starter",
+  "version": "1.0.0",
+  "author": "Zrzur",
+  "license": "MIT",
+  "icon": "art/icon.png",
+  "description": "What it does, in one sentence.",
+  "provider": "Starter\\StarterProvider",
+  "autoload": { "Starter\\": "php/" },
+  "requires": { "panel": "^2.0", "php": "^8.3", "sdk": "^2.0" },
+  "ui": {
+    "entry": "dist/client.js",
+    "mode": "native",
+    "prefix": "starter",
+    "screens": [
+      { "id": "main", "area": "server", "path": "starter", "permission": ["ext.starter.view"], "nav": { "label": "Starter", "icon": "sprout", "order": 50 } }
+    ]
+  }
+}
