@@ -18,6 +18,9 @@ final class StarterProvider extends ExtensionProvider
             $loader->addPath($this->extensionPath('resources', 'activity'));
         }
         $this->registerPermissions('What people may do with Starter.', ['view' => 'Open the page.']);
-        $this->registerApiRoutes();
+        // Only for our own addresses: routes nobody asks for make every page of the panel slower.
+        if (OwnRoutes::needed($this->id())) {
+            $this->registerApiRoutes();
+        }
     }
 }

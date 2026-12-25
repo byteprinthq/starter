@@ -43,6 +43,12 @@ None.
 
 The owner of a server and administrators may always. Others need the right, under Users on the server.
 
+## With Plans
+
+With the extension [Plans](https://github.com/byteprinthq/plans) you decide on which eggs Starter is there; closed, its page is refused. Without Plans nothing
+changes. `plans.json` says for which games an extension is made, `src/plans.ts` hides the entry, and `php/Allowed.php` is there for limits of your own; Starter
+has none.
+
 ## What leaves your panel
 
 Nothing.
@@ -63,6 +69,25 @@ It keeps nothing of its own. Lines it wrote into the activity log stay there.
 2. Run `byp dev`. It builds, installs on your test panel and does so again after every change.
 3. Write your words in `resources/lang/en/ui.php`, then in the other six languages.
 4. Put your own picture into `art/`.
+
+Settings: name them in English in the code, and write their words into `resources/lang/<language>/settings.php`. The page Byteprint shows them in the
+language of the reader:
+
+```php
+return [
+    'days' => [
+        'label' => 'Days to keep',
+        'help' => 'Older ones are removed.',
+        'options' => [
+            '30' => 'A month',
+        ],
+    ],
+];
+```
+
+Routes: `php/OwnRoutes.php` leaves them out while nobody asks for them. The panel goes through all its routes again for every extension it starts, so
+with many extensions this is what makes its pages quick or slow. Register yours inside `if (OwnRoutes::needed($this->id()))`, and nowhere build
+an address with `route()` from them; `url()` always works.
 
 ## Made by Zrzur
 
