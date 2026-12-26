@@ -26,10 +26,14 @@ The page says the name of the server. The button writes one line into the activi
 
 ## Install
 
-    byp install https://github.com/byteprinthq/starter
+You need Pterodactyl v2.
 
-You need Pterodactyl v2 and [byp](https://github.com/byteprinthq/byteprint). Without byp: take the `.byp` file from the newest release, rename it to
-`.pteroext` and upload it under Admin, Extensions.
+**In the panel.** Download the `.pteroext` file of the [newest release](https://github.com/byteprinthq/starter/releases/latest). In the admin area open **Extensions**, press **Install**,
+choose the file and tick **Enable after install**. For an update do the same with the newer file; the panel asks before it replaces the old one.
+
+**With one line.** [byp](https://github.com/byteprinthq/byteprint) is our free tool for the machine the panel runs on. It installs, updates and takes back:
+
+    byp install https://github.com/byteprinthq/starter
 
 ## Settings
 
